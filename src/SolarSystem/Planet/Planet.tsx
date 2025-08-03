@@ -1,4 +1,4 @@
-import { Dimension } from "../Types";
+import { Dimension } from "../Dimension";
 import { Sphere } from "../Sphere/Sphere";
 import { useState, type JSX } from "react";
 import type { PlanetProps } from "./Types";

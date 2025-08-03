@@ -1,6 +1,6 @@
 import { Color } from "three";
 import type { JSX } from "react";
-import { Dimension } from "./Types";
+import { Dimension } from "./Dimension";
 import { Sphere } from "./Sphere/Sphere";
 import { SolarSystem } from "./SolarSystem";
 import { useThree } from "@react-three/fiber";

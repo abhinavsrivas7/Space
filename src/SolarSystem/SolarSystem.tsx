@@ -1,6 +1,6 @@
-import { Planet } from "./Planet/Planet";
 import { Sun } from "./Sun";
 import type { JSX } from "react";
+import { Planet } from "./Planet/Planet";
 
 export const SolarSystem = (): JSX.Element => {
     return <>
