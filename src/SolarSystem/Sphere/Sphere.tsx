@@ -7,21 +7,12 @@ export const Sphere = (props: SphereProps): JSX.Element => {
     const meshRef = useRef<Mesh>(null);
 
     useFrame(() => {
-        if(meshRef.current && props.Animation?.Rotation) {
-            meshRef.current.rotation.x = props.Animation.Rotation.X;
-            meshRef.current.rotation.y = props.Animation.Rotation.Y;
-            meshRef.current.rotation.z = props.Animation.Rotation.Z;
-        }
-
-        if(meshRef.current && props.Animation?.Translation) {
-            meshRef.current.position.x = props.Animation.Translation.X;
-            meshRef.current.position.y = props.Animation.Translation.Y;
-            meshRef.current.position.z = props.Animation.Translation.Z;
-        }
+        props.Animation?.Rotation?.AssignTo(meshRef.current?.rotation);
+        props.Animation?.Translation?.AssignTo(meshRef.current?.position);
     });
 
     return <mesh 
-        position={props.Position.GetVector()} 
+        position={props.Position.ToVector()} 
         ref={meshRef}>
         <sphereGeometry args={[props.Radius]} />
         <meshStandardMaterial 

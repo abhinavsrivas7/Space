@@ -1,10 +1,6 @@
 import type { Texture } from "three";
-
-import { 
-    Dimension, 
-    type Animation, 
-    type Transparency 
-} from "../Types";
+import { Dimension } from "../Dimension";
+import { type Animation, type Transparency } from "../Types";
 
 export type SphereProps = {
     Radius: number;
